@@ -1,0 +1,109 @@
+/* Body & Heading */
+body {
+  text-align: center;
+  background-color: rgb(70, 234, 240);
+  font-family: 'Arvo', cursive;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 5rem;
+  color: #1b1c1d;
+  text-shadow: 3px 0 #c0658e;
+  margin-top: 30px;
+}
+
+footer {
+  color: #150322;
+  font-family: sans-serif;
+  margin-top: 50px;
+}
+
+/* Drum Buttons */
+.set {
+  margin: 5% auto;
+}
+
+.drum {
+  outline: none;
+  border: 10px solid #bdcbf0;
+  font-size: 4rem;
+  font-weight: 900;
+  color: #DA0463;
+  text-shadow: 3px 0 #DBEDF3;
+  border-radius: 0%; /* circular buttons */
+  display: inline-block;
+  width: 130px;
+  height: 130px;
+  text-align: center;
+  margin: 10px;
+  background-color: white;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent; /* remove mobile highlight */
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.drum:active,
+.drum.pressed {
+  transform: scale(0.9);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  opacity: 0.8;
+}
+
+/* Drum images */
+.w { background-image: url("images/tom1.png"); }
+.a { background-image: url("images/tom2.png"); }
+.s { background-image: url("images/tom3.png"); }
+.d { background-image: url("images/tom4.png"); }
+.j { background-image: url("images/snare.png"); }
+.k { background-image: url("images/crash.png"); }
+.l { background-image: url("images/kick.png"); }
+
+/* Controls */
+.controls {
+  margin-top: 30px;
+}
+
+.controls .row {
+  margin: 15px 0;
+}
+
+/* Control buttons */
+.controls button {
+  margin: 10px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 25px; /* pill-shaped */
+  border: 2px solid #bdcbf0;
+  background-color: #ffffff;
+  color: #1b1c1d;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.controls button:hover {
+  background-color: #cce8f1;
+  transform: scale(1.05);
+}
+
+.controls button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Tempo input */
+.controls input[type="range"] {
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+#tempoValue {
+  font-weight: bold;
+  color: white;
+  margin-left: 10px;
+}
